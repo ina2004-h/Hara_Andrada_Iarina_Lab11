@@ -1,0 +1,6 @@
+@Hara_Andrada_Iarina_Lab11_HostAddress = http://localhost:5041
+
+GET {{Hara_Andrada_Iarina_Lab11_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
